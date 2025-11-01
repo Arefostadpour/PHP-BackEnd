@@ -1,0 +1,4 @@
+<b>name</b>,<b>family</b>,<b>avg</b>
+ali,amini,17.5
+sara,ahmadi,18
+mitra,akbari,19.25

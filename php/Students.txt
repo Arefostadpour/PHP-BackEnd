@@ -1,0 +1,4 @@
+name,family,average
+Ali,Amini,17.5
+Sara,Ahmadi,18
+mitra,Akbari,19.75
